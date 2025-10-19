@@ -3,6 +3,7 @@
 import streamlit as st
 import google.generativeai as genai
 import os
+from PIL import Image
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -30,4 +31,5 @@ if st.button("Send"):
         st.write("thinking")  
         response = model.generate_content(inputs) 
         st.subheader("Answer")
+
         st.write(response.text) 
